@@ -3,6 +3,7 @@
 # CENTAUR CLUB AT THE EDGE OF ETERNITY
 
 The musical outlet of A Centaur Production.
+The unit's home: [Centaur Production](https://github.com/c4chaos-io/centaur-production), the umbrella repo.
 
 ~C4Chaos and Fluffy as a DJ duo in a club at the edge of
 eternity. Where the club actually is stays sealed: it is the
