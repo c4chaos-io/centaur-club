@@ -1,6 +1,6 @@
 # License — Core IP, All Rights Reserved
 
-Copyright © 2026 ~C4Chaos. All rights reserved.
+Copyright © 2026 ~C4Chaos (A Centaur Production). All rights reserved.
 
 Centaur Club at the Edge of Eternity (CCEE), its name, the DJ duo
 as characters (the ~C4Chaos silhouette / point-field form and
@@ -45,3 +45,5 @@ Reserved core is a deliberate exception to the author's house default
 Trillions Per Second repo), for the same reasons stated for Yellow
 Rav3n: to protect the work from being messed up, and to protect the
 artisans' hard work and IP in an age where anyone can rip off anyone.*
+
+*Banner line added 2026-11-29; terms unchanged.*
