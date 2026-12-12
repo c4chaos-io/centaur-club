@@ -13,12 +13,10 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ## Latest
 
-- 2026-12-12 — [CENTAUR CLUB: TOKYO EDGE.](posts/2026-12-12-trk02-tokyo-edge-launch.md)
-  — the TRK02 film launch post.
-- [DN-002 — TRK02: Tokyo Edge](directors-notes/DN-002-TRK02-TOKYO-EDGE.md)
-  — the Director's Note for the track.
-- [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md)
-  — the track's full production record.
+- [TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)
+  — the newest track page.
+- [TRK01 — Edge of Eternity](posts/2026-11-16-trk01-launch.md)
+  — the opening track's page.
 
 ## Tracks
 

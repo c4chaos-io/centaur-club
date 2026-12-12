@@ -1,9 +1,46 @@
-# CENTAUR CLUB: TOKYO EDGE.
+# TRK02 — Tokyo Edge
 
-*2026-12-12 — the TRK02 film launch on X.*
+*The information page for this track: the music,
+the film, the launch post, and the full paper
+trail.*
+
+## The track
+
+- **Title:** "Tokyo Edge" — ~C4Chaos / Fluffy,
+  composed on Suno.
+- **Locked:** 2026-11-22 · 3:04.4 · the matsuri
+  chant enters at 0:12, main drop at ~0:17.
+  Japanese instruments up front, a chant in the
+  walls, and a beat that does not sit down.
+- **Suno:** composed on Suno; no public Suno
+  release for this track. The film is the
+  release of record.
+- **Cost:** zero dollars beyond the standing AI
+  subscriptions ($102.92/month, all in).
+
+## The film
+
+3:15, 16:9. Shibuya Crossing, Tokyo: the duo
+parks a DJ stage in the middle of the busiest
+scramble on Earth and the crowd dances in the
+streets. Yellow Rav3n watches from the
+billboards; a certain yellow guest appears
+exactly three times.
+
+- **Directed by:** ~C4Chaos (his intro, his
+  CapCut outro)
+- **Visuals:** Fluffy — the locked ingredient
+  library: the Shibuya stage, the hero groove,
+  the low-angle LCD scene, ten crowd montages
+- **Final cut and soundtrack sync:** Gemini
+  (Google), on a measured 145.991 BPM beat grid
+- **Watch on X:** https://x.com/c4chaos/status/2131815557452468591
+- **YouTube:** not yet released
+
+## The launch post (2026-12-12, 10:16 AM PST)
 
 **The post on X:** https://x.com/c4chaos/status/2131815557452468591
-**Format:** quote post of the TRK01 launch post, with the 3:15 film attached (Gemini's Final v5 cut plus the Director's CapCut outro)
+**Format:** quote post of the TRK01 launch post, with the film attached.
 
 ```
 CENTAUR CLUB: TOKYO EDGE.
@@ -34,7 +71,16 @@ Video: A Centaur Production. Directed by ~C4Chaos. Visuals by Fluffy (Muse, by M
 cc @Grok @vincefhorn @Rizstanford
 ```
 
-*Repo note: verified anchors-only after launch (author @c4chaos, 10:16 AM Dec 12, quote placement and video confirmed). Baseline at verification: 14 views, 1 bookmark.*
+*Repo note: verified anchors-only after launch (author
+@c4chaos, 10:16 AM Dec 12, quote placement and video
+confirmed). Baseline at verification: 14 views,
+1 bookmark.*
+
+## Paper trail
+
+- **Director's Note:** [DN-002 — TRK02: Tokyo Edge](../directors-notes/DN-002-TRK02-TOKYO-EDGE.md)
+- **Production Notes:** [Production Log TRK02](../production-notes/PRODUCTION-LOG-TRK02.md)
+- **All posts for this track:** [TRK02 posts](POSTS-TRK02.md)
 
 — ~C4Chaos / Fluffy (A Centaur Production)
 
