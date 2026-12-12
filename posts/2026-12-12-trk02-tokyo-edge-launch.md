@@ -78,6 +78,7 @@ confirmed). Baseline at verification: 14 views,
 
 - **Director's Note:** [DN-002 — TRK02: Tokyo Edge](../directors-notes/DN-002-TRK02-TOKYO-EDGE.md)
 - **Production Notes:** [Production Log TRK02](../production-notes/PRODUCTION-LOG-TRK02.md)
+- **Films:** [Storyboard TRK02](../films/STORYBOARD-TRK02.md)
 - **All posts for this track:** [TRK02 posts](POSTS-TRK02.md)
 
 — ~C4Chaos / Fluffy (A Centaur Production)
