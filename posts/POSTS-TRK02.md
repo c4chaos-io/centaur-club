@@ -6,6 +6,9 @@ newest first. The master index of all posts is the
 
 ## Entries (newest first)
 
+- [2026-12-12 — "AI Music Freaks" QT](2026-12-12-trk02-ai-music-freaks-qt.md)
+  — the outreach quote post: a reply to
+  @PandoraParallel, carrying the film.
 - [2026-12-12 — Suno link reply](2026-12-12-trk02-suno-link-reply.md)
   — the self-reply under the launch post: the
   track on Suno, linked.

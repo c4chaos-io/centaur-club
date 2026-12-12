@@ -57,6 +57,9 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 
 ## Posts
 
+- 2026-12-12 — **Outreach QT:** "you had us at
+  'AI Music Freaks'" — the film, carried into
+  @PandoraParallel's thread.
 - 2026-12-12 — **Suno link reply:** the track,
   linked in a self-reply under the launch post.
 - 2026-12-12 — **YouTube release:** the TRK02 film

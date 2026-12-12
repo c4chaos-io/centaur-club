@@ -6,6 +6,9 @@ folder; the repo logs only what actually posted.
 
 ## Entries (newest first)
 
+- [2026-12-12 — You had us at "AI Music Freaks"](2026-12-12-trk02-ai-music-freaks-qt.md)
+  — the outreach quote post: a reply to
+  @PandoraParallel, carrying the TRK02 film.
 - [2026-12-12 — Tokyo Edge on Suno, linked](2026-12-12-trk02-suno-link-reply.md)
   — the self-reply under the TRK02 launch post:
   the track on Suno, linked.
