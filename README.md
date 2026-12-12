@@ -59,6 +59,9 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 
 - 2026-12-12 — **YouTube release:** the TRK02 film
   joins the Centaur Club playlist on YouTube.
+- 2026-12-12 — **Repo links reply:** the full
+  record, linked in a self-reply under the
+  launch post.
 - 2026-12-12 — **Launch:** "CENTAUR CLUB: TOKYO EDGE."
   The TRK02 film launch on X:
   https://x.com/c4chaos/status/2131815557452468591

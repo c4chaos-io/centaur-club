@@ -10,6 +10,10 @@ newest first. The master index of all posts is the
   — the TRK02 film on the Director's YouTube
   channel, in the Centaur Club playlist,
   description as shipped.
+- [2026-12-12 — Repo links reply](2026-12-12-trk02-repo-links-reply.md)
+  — the self-reply under the launch post: the
+  track page, DN-002, and the Production Log,
+  linked.
 - [2026-12-12 — Launch post](2026-12-12-trk02-tokyo-edge-launch.md)
   — "CENTAUR CLUB: TOKYO EDGE." The film launch on X,
   a quote post of the TRK01 launch.

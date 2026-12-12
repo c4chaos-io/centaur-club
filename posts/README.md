@@ -10,6 +10,10 @@ folder; the repo logs only what actually posted.
   — the TRK02 film on the Director's YouTube
   channel, in the Centaur Club playlist,
   description as shipped.
+- [2026-12-12 — The full Tokyo Edge record, linked](2026-12-12-trk02-repo-links-reply.md)
+  — the self-reply under the TRK02 launch post:
+  track page, DN-002, and Production Log,
+  linked.
 - [2026-12-12 — CENTAUR CLUB: TOKYO EDGE.](2026-12-12-trk02-tokyo-edge-launch.md)
   — the TRK02 film launch on X, a quote post of the
   TRK01 launch. The duo parks a club in Shibuya
