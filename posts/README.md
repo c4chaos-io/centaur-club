@@ -11,6 +11,12 @@ The public posts, filed with their final texts.
   22 approved, and the $0 receipts.
 
 Full texts: [POSTS-TRK01.md](POSTS-TRK01.md).
+- [Launch post](POSTS-TRK02.md#launch-post-2026-12-12-1016-am-pst)
+  (2026-12-12) — "CENTAUR CLUB: TOKYO EDGE." The TRK02 film
+  launch on X, a quote post of the TRK01 launch:
+  https://x.com/c4chaos/status/2131815557452468591
+
+Full texts: [POSTS-TRK02.md](POSTS-TRK02.md).
 
 ---
 

@@ -6,6 +6,9 @@ what it taught. [Yellow Rav3n](https://github.com/c4chaos-io/yellow-rav3n) style
 - [DN-001 — TRK01: Edge of Eternity](DN-001-TRK01-EDGE-OF-ETERNITY.md)
   (2026-11-17) — the captain's log of the first track and film:
   the method, the receipts, and the shoestring doctrine.
+- [DN-002 — TRK02: Tokyo Edge](DN-002-TRK02-TOKYO-EDGE.md)
+  (2026-11-23) — the crew gets bigger: three lanes, one film,
+  the low-angle lesson, and the marinating.
 
 ---
 
