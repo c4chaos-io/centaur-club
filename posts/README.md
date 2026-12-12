@@ -1,22 +1,36 @@
 # Posts — Centaur Club
 
-The public posts, filed with their final texts.
+The public posts, filed as shipped. One dated file
+per post, newest first. Drafts never enter this
+folder; the repo logs only what actually posted.
 
-- [Launch post](POSTS-TRK01.md#launch-post-2026-11-16-732-am-pst)
-  (2026-11-16) — "CENTAUR CLUB: EDGE OF ETERNITY." The TRK01
-  film launch on X:
-  https://x.com/c4chaos/status/2122352026877300958
-- [Follow-up: outtakes and receipts](POSTS-TRK01.md#follow-up-outtakes-and-receipts-2026-11-17)
-  (2026-11-17) — "FLUFFY IN THE MIX: THE OUTTAKES." 64 clips,
-  22 approved, and the $0 receipts.
+## Entries (newest first)
 
-Full texts: [POSTS-TRK01.md](POSTS-TRK01.md).
-- [Launch post](POSTS-TRK02.md#launch-post-2026-12-12-1016-am-pst)
-  (2026-12-12) — "CENTAUR CLUB: TOKYO EDGE." The TRK02 film
-  launch on X, a quote post of the TRK01 launch:
-  https://x.com/c4chaos/status/2131815557452468591
+- [2026-12-12 — CENTAUR CLUB: TOKYO EDGE.](2026-12-12-trk02-tokyo-edge-launch.md)
+  — the TRK02 film launch on X, a quote post of the
+  TRK01 launch. The duo parks a club in Shibuya
+  Crossing; a yellow guest appears exactly three
+  times.
+- [2026-11-30 — TRK01 on YouTube](2026-11-30-trk01-youtube-release.md)
+  — the TRK01 film on the Director's YouTube
+  channel, description as shipped.
+- [2026-11-21 — THE SINGULARITY IS HERE.](2026-11-21-trk01-singularity-booster.md)
+  — a one-line booster quote post of the TRK01
+  launch, tags as the cc.
+- [2026-11-18 — THE CENTAUR CLUB IS NOW OFFICIALLY OPEN.](2026-11-18-trk01-repo-launch.md)
+  — this repo's launch post, GitHub repo style.
+- [2026-11-17 — FLUFFY IN THE MIX: THE OUTTAKES.](2026-11-17-trk01-outtakes-receipts.md)
+  — the outtake that outgrew its slot, plus the
+  $0 receipts: 64 clips, 22 approved.
+- [2026-11-16 — CENTAUR CLUB AT THE EDGE OF ETERNITY.](2026-11-16-trk01-launch.md)
+  — the TRK01 film launch on X. The first post.
 
-Full texts: [POSTS-TRK02.md](POSTS-TRK02.md).
+## Per-track indexes
+
+- [TRK02 — Tokyo Edge](POSTS-TRK02.md)
+- [TRK01 — Edge of Eternity](POSTS-TRK01.md)
+
+*~C4Chaos / Fluffy (A Centaur Production)*
 
 ---
 

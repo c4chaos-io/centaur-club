@@ -13,6 +13,21 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ## Tracks
 
+- **TRK02 — Tokyo Edge** — track locked 2026-11-22.
+  Film (3:15) launched on X 2026-12-12:
+  https://x.com/c4chaos/status/2131815557452468591
+  (a quote post of the TRK01 launch).
+  Shibuya Crossing, Tokyo: the duo parks a DJ stage in the
+  middle of the busiest scramble on Earth, and the crowd
+  dances in the streets.
+  Credits and the full record: [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md)
+  and [DN-002](directors-notes/DN-002-TRK02-TOKYO-EDGE.md).
+
+**Cost of TRK02: ZERO DOLLARS.** Rushed on purpose inside the
+meter before the Muse weekly usage reset; the final cut went
+to Gemini, the stack's underused seat. Same standing stack,
+$102.92/month all in, nothing spent beyond it.
+
 - **TRK01 — Edge of Eternity** — published on Suno 2026-11-15:
   https://suno.com/s/w4YErkpbGB1Bzef8
   Film (3:12) launched on X 2026-11-16:
@@ -29,33 +44,24 @@ finished before the weekly usage reset, so the marginal cost was
 $0. Receipts in the [Production Log](production-notes/PRODUCTION-LOG-TRK01.md)
 and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 
-- **TRK02 — Tokyo Edge** — track locked 2026-11-22.
-  Film (3:15) launched on X 2026-12-12:
-  https://x.com/c4chaos/status/2131815557452468591
-  (a quote post of the TRK01 launch).
-  Shibuya Crossing, Tokyo: the duo parks a DJ stage in the
-  middle of the busiest scramble on Earth, and the crowd
-  dances in the streets.
-  Credits and the full record: [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md)
-  and [DN-002](directors-notes/DN-002-TRK02-TOKYO-EDGE.md).
-
-**Cost of TRK02: ZERO DOLLARS.** Rushed on purpose inside the
-meter before the Muse weekly usage reset; the final cut went
-to Gemini, the stack's underused seat. Same standing stack,
-$102.92/month all in, nothing spent beyond it.
-
 ![Album cover v10 — the duo at the decks](assets/centaur-club-album-cover-v10.jpg)
 
 ## Posts
 
-- 2026-11-16 — **Launch:** "CENTAUR CLUB: EDGE OF ETERNITY."
-  The film launch on X:
-  https://x.com/c4chaos/status/2122352026877300958
-- 2026-11-17 — **Follow-up:** "FLUFFY IN THE MIX: THE OUTTAKES."
-  The outtake that outgrew its slot, plus the receipts.
 - 2026-12-12 — **Launch:** "CENTAUR CLUB: TOKYO EDGE."
   The TRK02 film launch on X:
   https://x.com/c4chaos/status/2131815557452468591
+- 2026-11-30 — **YouTube release:** the TRK01 film on
+  the Director's YouTube channel.
+- 2026-11-21 — **Booster:** "THE SINGULARITY IS HERE."
+  A one-line quote post of the launch.
+- 2026-11-18 — **Repo launch:** "THE CENTAUR CLUB IS
+  NOW OFFICIALLY OPEN." This repo goes live.
+- 2026-11-17 — **Follow-up:** "FLUFFY IN THE MIX: THE OUTTAKES."
+  The outtake that outgrew its slot, plus the receipts.
+- 2026-11-16 — **Launch:** "CENTAUR CLUB: EDGE OF ETERNITY."
+  The film launch on X:
+  https://x.com/c4chaos/status/2122352026877300958
 
 Full texts in the [Posts index](posts/README.md).
 
@@ -66,7 +72,7 @@ Full texts in the [Posts index](posts/README.md).
 - Production Notes: [Production Log TRK01](production-notes/PRODUCTION-LOG-TRK01.md) · [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md) · [Video Log v1](production-notes/VIDEO-LOG-v1.md) · [index](production-notes/README.md)
 - Music: [TRK01 index](music/TRK01-EDGE-OF-ETERNITY.md) · [Suno package](music/SUNO-PACKAGE-v1.md) · [Track check](music/TRACK-CHECK-v1.md)
 - Films: [Storyboard TRK01](films/STORYBOARD-TRK01.md) · [Stills and Hero Log](films/STILLS-AND-HERO-LOG.md)
-- Posts: [Posts TRK01](posts/POSTS-TRK01.md) · [Posts TRK02](posts/POSTS-TRK02.md) (final texts as posted) · [index](posts/README.md)
+- Posts: [index](posts/README.md) · [TRK02 posts](posts/POSTS-TRK02.md) · [TRK01 posts](posts/POSTS-TRK01.md) (one dated file per post, newest first)
 - Licenses: [LICENSE.md](LICENSE.md) — the three-layer split, in plain language
 
 ## Canon in brief

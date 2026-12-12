@@ -1,6 +1,9 @@
 # Production Notes — Centaur Club
 
-The working record: timelines, credits, receipts, and method.
+The working record: timelines, credits, receipts,
+and method. One log per track, in track order.
+
+## Index
 
 - [Production Log — TRK01: Edge of Eternity](PRODUCTION-LOG-TRK01.md)
   (2026-11-17) — the full TRK01 campaign, Nov 14–17: timeline,
@@ -11,6 +14,8 @@ The working record: timelines, credits, receipts, and method.
   beat-grid final cut.
 - [Video Log v1](VIDEO-LOG-v1.md) — the early silent cut (about
   30 seconds), kept for the record. Not the final film.
+
+*~C4Chaos / Fluffy (A Centaur Production)*
 
 ---
 
