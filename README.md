@@ -11,9 +11,18 @@ ending of the first film, and it is described in no file here.
 Watch to the end. Music, films, and the full production paper
 trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/c4chaos-io/yellow-rav3n) style.
 
+## Latest
+
+- 2026-12-12 — [CENTAUR CLUB: TOKYO EDGE.](posts/2026-12-12-trk02-tokyo-edge-launch.md)
+  — the TRK02 film launch post.
+- [DN-002 — TRK02: Tokyo Edge](directors-notes/DN-002-TRK02-TOKYO-EDGE.md)
+  — the Director's Note for the track.
+- [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md)
+  — the track's full production record.
+
 ## Tracks
 
-- **TRK02 — Tokyo Edge** — track locked 2026-11-22.
+- **[TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)** — track locked 2026-11-22.
   Film (3:15) launched on X 2026-12-12:
   https://x.com/c4chaos/status/2131815557452468591
   (a quote post of the TRK01 launch).
@@ -28,7 +37,7 @@ meter before the Muse weekly usage reset; the final cut went
 to Gemini, the stack's underused seat. Same standing stack,
 $102.92/month all in, nothing spent beyond it.
 
-- **TRK01 — Edge of Eternity** — published on Suno 2026-11-15:
+- **[TRK01 — Edge of Eternity](posts/2026-11-16-trk01-launch.md)** — published on Suno 2026-11-15:
   https://suno.com/s/w4YErkpbGB1Bzef8
   Film (3:12) launched on X 2026-11-16:
   https://x.com/c4chaos/status/2122352026877300958
