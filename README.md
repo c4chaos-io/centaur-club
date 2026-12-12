@@ -21,6 +21,8 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 ## Tracks
 
 - **[TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)** — track locked 2026-11-22.
+  Track published on Suno:
+  https://suno.com/s/PQsAmqQ5SsEMJaNI
   Film (3:15) launched on X 2026-12-12:
   https://x.com/c4chaos/status/2131815557452468591
   (a quote post of the TRK01 launch).

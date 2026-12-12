@@ -6,6 +6,7 @@
 ## The work
 
 - **Track:** "Tokyo Edge" by ~C4Chaos / Fluffy, composed on Suno.
+  Published on Suno: https://suno.com/s/PQsAmqQ5SsEMJaNI
   Locked 2026-11-22. Runtime 3:04.4, 48 kHz stereo, minus 15.5
   LUFS integrated. Measured tempo of record: 145.991 BPM
   (Gemini's beat grid, 2026-11-23). Meter map: chanting enters at

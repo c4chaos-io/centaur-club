@@ -12,9 +12,7 @@ trail.*
   chant enters at 0:12, main drop at ~0:17.
   Japanese instruments up front, a chant in the
   walls, and a beat that does not sit down.
-- **Suno:** composed on Suno; no public Suno
-  release for this track. The film is the
-  release of record.
+- **On Suno:** https://suno.com/s/PQsAmqQ5SsEMJaNI
 - **Cost:** zero dollars beyond the standing AI
   subscriptions ($102.92/month, all in).
 
