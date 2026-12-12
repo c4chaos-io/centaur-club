@@ -1,5 +1,7 @@
 # STORYBOARD — TRK02: TOKYO EDGE
 
+![Storyboard TRK02 — board v6](../assets/storyboard-trk02-v6-board.png)
+
 This is where the film started. "Tokyo Edge" was developed
 from this storyboard: the track was mapped first, the shots
 were planned panel by panel against the music, stills were
