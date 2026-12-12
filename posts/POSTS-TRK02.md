@@ -6,6 +6,10 @@ newest first. The master index of all posts is the
 
 ## Entries (newest first)
 
+- [2026-12-12 — YouTube release](2026-12-12-trk02-youtube-release.md)
+  — the TRK02 film on the Director's YouTube
+  channel, in the Centaur Club playlist,
+  description as shipped.
 - [2026-12-12 — Launch post](2026-12-12-trk02-tokyo-edge-launch.md)
   — "CENTAUR CLUB: TOKYO EDGE." The film launch on X,
   a quote post of the TRK01 launch.

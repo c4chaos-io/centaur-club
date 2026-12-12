@@ -33,7 +33,10 @@ exactly three times.
 - **Final cut and soundtrack sync:** Gemini
   (Google), on a measured 145.991 BPM beat grid
 - **Watch on X:** https://x.com/c4chaos/status/2131815557452468591
-- **YouTube:** not yet released
+- **On YouTube:** https://youtu.be/0Fyhd02YRXQ
+  (released 2026-12-12, in the Centaur Club
+  playlist; the description as shipped is filed
+  in the [YouTube release post](2026-12-12-trk02-youtube-release.md))
 
 ## The launch post (2026-12-12, 10:16 AM PST)
 
