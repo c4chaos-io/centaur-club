@@ -6,6 +6,9 @@ folder; the repo logs only what actually posted.
 
 ## Entries (newest first)
 
+- [2026-12-12 — Tokyo Edge on Suno, linked](2026-12-12-trk02-suno-link-reply.md)
+  — the self-reply under the TRK02 launch post:
+  the track on Suno, linked.
 - [2026-12-12 — TRK02 on YouTube](2026-12-12-trk02-youtube-release.md)
   — the TRK02 film on the Director's YouTube
   channel, in the Centaur Club playlist,

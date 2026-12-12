@@ -6,6 +6,9 @@ newest first. The master index of all posts is the
 
 ## Entries (newest first)
 
+- [2026-12-12 — Suno link reply](2026-12-12-trk02-suno-link-reply.md)
+  — the self-reply under the launch post: the
+  track on Suno, linked.
 - [2026-12-12 — YouTube release](2026-12-12-trk02-youtube-release.md)
   — the TRK02 film on the Director's YouTube
   channel, in the Centaur Club playlist,
