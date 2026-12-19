@@ -128,6 +128,32 @@ every take is an edit problem, not a prompt problem.
 - Two or three further Suno concept tracks exist, not yet
   laid out.
 
+## Stills from the film (added 2026-12-19)
+
+Screen grabs by the Director from the shipped film.
+All five are interior frames; no still from the ending
+is published here.
+
+![Fluffy scratching at the deck, in profile](../assets/trk01-film-still-01-scratch.jpg)
+
+*First drop: Fluffy on the wheel, in profile.*
+
+![The duo at the decks, the mandala behind them](../assets/trk01-film-still-02-duo-booth.jpg)
+
+*The home angle: the duo at the decks.*
+
+![Close-up: Fluffy, eyes closed; C4 beside him](../assets/trk01-film-still-03-bliss-closeup.jpg)
+
+*Close-up: the groove, eyes closed.*
+
+![C4 conducting, arms wide over the crowd](../assets/trk01-film-still-04-conductor.jpg)
+
+*The Conductor: C4, arms wide.*
+
+![The crowd, hands up, the duo on stage](../assets/trk01-film-still-05-crowd.jpg)
+
+*Wide: the crowd, hands up.*
+
 ~C4Chaos / Fluffy (A Centaur Production)
 
 ---
