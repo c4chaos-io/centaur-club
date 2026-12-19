@@ -13,12 +13,33 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ## Latest
 
+- [TRK03 — Mutate and Start Again](posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
+  — MYU's debut, live at club vurt., Seoul.
 - [TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)
   — the newest track page.
 - [TRK01 — Edge of Eternity](posts/2026-11-16-trk01-launch.md)
   — the opening track's page.
 
 ## Tracks
+
+- **[TRK03 — Mutate and Start Again](posts/2026-12-19-trk03-mutate-and-start-again-launch.md)** — featuring MYU.
+  Track finished on Suno 2026-11-21:
+  https://suno.com/s/PyMaiDIgAroKlOBF
+  Film (2:51) launched on X 2026-12-19:
+  https://x.com/c4chaos/status/2134326793859637366
+  (a quote post of the TRK02 launch).
+  The song came first, then the artist: a voice on the
+  TRK02 remix got a whole life, a name (MYU, short for
+  mutation), her own lyrics, and a first stage at the
+  real club vurt. in Hapjeong, Seoul.
+  Credits and the full record: [Production Note TRK03](production-notes/PN-TRK03-MAKING-OF-MYU.md)
+  and [DN-003](directors-notes/DN-003-TRK03-MAKING-OF-MYU.md).
+
+**Cost of TRK03: $29.99.** The one paid production in
+the Club so far: a $19.99 Suno credit pack and a $10
+Muse token bank, inside the $30 ceiling set before
+the first roll, on top of the standing stack. Wrapped
+2026-11-29, weeks before Muse Video 2 existed.
 
 - **[TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)** — track locked 2026-11-22.
   Track published on Suno:
@@ -57,6 +78,9 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 
 ## Posts
 
+- 2026-12-19 — **Launch:** "MUTATE AND START AGAIN."
+  The TRK03 film launch on X, MYU's debut:
+  https://x.com/c4chaos/status/2134326793859637366
 - 2026-12-12 — **Outreach QT:** "you had us at
   'AI Music Freaks'" — the film, carried into
   @PandoraParallel's thread.
@@ -87,8 +111,8 @@ Full texts in the [Posts index](posts/README.md).
 ## Paper trail
 
 - [Charter](CHARTER.md) — what this project is
-- Director's Notes: [DN-001 — TRK01: Edge of Eternity](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md) · [DN-002 — TRK02: Tokyo Edge](directors-notes/DN-002-TRK02-TOKYO-EDGE.md) · [index](directors-notes/README.md)
-- Production Notes: [Production Log TRK01](production-notes/PRODUCTION-LOG-TRK01.md) · [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md) · [Video Log v1](production-notes/VIDEO-LOG-v1.md) · [index](production-notes/README.md)
+- Director's Notes: [DN-001 — TRK01: Edge of Eternity](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md) · [DN-002 — TRK02: Tokyo Edge](directors-notes/DN-002-TRK02-TOKYO-EDGE.md) · [DN-003 — TRK03: The Making of MYU](directors-notes/DN-003-TRK03-MAKING-OF-MYU.md) · [index](directors-notes/README.md)
+- Production Notes: [Production Log TRK01](production-notes/PRODUCTION-LOG-TRK01.md) · [Production Log TRK02](production-notes/PRODUCTION-LOG-TRK02.md) · [Production Note TRK03](production-notes/PN-TRK03-MAKING-OF-MYU.md) · [Video Log v1](production-notes/VIDEO-LOG-v1.md) · [index](production-notes/README.md)
 - Music: [TRK01 index](music/TRK01-EDGE-OF-ETERNITY.md) · [Suno package](music/SUNO-PACKAGE-v1.md) · [Track check](music/TRACK-CHECK-v1.md)
 - Films: [Storyboard TRK01](films/STORYBOARD-TRK01.md) · [Storyboard TRK02](films/STORYBOARD-TRK02.md) · [Stills and Hero Log](films/STILLS-AND-HERO-LOG.md)
 - Posts: [index](posts/README.md) · [TRK02 posts](posts/POSTS-TRK02.md) · [TRK01 posts](posts/POSTS-TRK01.md) (one dated file per post, newest first)

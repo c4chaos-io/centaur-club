@@ -12,6 +12,11 @@ and method. One log per track, in track order.
   (2026-11-23) — the TRK02 campaign, Nov 21–23: the Shibuya
   build day, the locked ingredient library, and Gemini's
   beat-grid final cut.
+- [Production Note — TRK03: The Making of MYU and Her Backstory](PN-TRK03-MAKING-OF-MYU.md)
+  (2026-12-19) — the TRK03 record: the date ledger from
+  the Nov 21 track to the Dec 19 launch, the slateboard
+  as built, the bookends, the filed failures, and the
+  $29.99 it cost.
 - [Video Log v1](VIDEO-LOG-v1.md) — the early silent cut (about
   30 seconds), kept for the record. Not the final film.
 

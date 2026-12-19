@@ -6,6 +6,9 @@ folder; the repo logs only what actually posted.
 
 ## Entries (newest first)
 
+- [2026-12-19 — MUTATE AND START AGAIN.](2026-12-19-trk03-mutate-and-start-again-launch.md)
+  — the TRK03 launch post on X: MYU's debut, the film
+  live at club vurt., Seoul, quoting the TRK02 launch.
 - [2026-12-12 — You had us at "AI Music Freaks"](2026-12-12-trk02-ai-music-freaks-qt.md)
   — the outreach quote post: a reply to
   @PandoraParallel, carrying the TRK02 film.

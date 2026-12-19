@@ -12,6 +12,10 @@ cost, and what it taught. Numbered DN-001, DN-002,
 - [DN-002 — TRK02: Tokyo Edge](DN-002-TRK02-TOKYO-EDGE.md)
   (2026-11-23) — the crew gets bigger: three lanes, one film,
   the low-angle lesson, and the marinating.
+- [DN-003 — TRK03: The Making of MYU](DN-003-TRK03-MAKING-OF-MYU.md)
+  (2026-12-19) — the song came first, then the artist:
+  why a voice that belonged to nobody got a whole life
+  before she got a video.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
 
