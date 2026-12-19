@@ -106,6 +106,22 @@ Director's CapCut outro and the launch.
   flicker, beat-kick zoom punches, damped shake; zero flash
   effects.
 
+## Stills from the film (added 2026-12-19)
+
+Screen grabs by the Director from the shipped film.
+
+![The club parked in Shibuya Crossing, aerial](../assets/trk02-film-still-01-aerial.jpg)
+
+*The opening aerial: the stage in the center of the crossing.*
+
+![Fluffy at the decks, eyes closed; C4 beside him](../assets/trk02-film-still-02-decks-bliss.jpg)
+
+*The duo at the desk, mid-drop.*
+
+![The duo under the LCD billboards](../assets/trk02-film-still-03-lcd-duo.jpg)
+
+*The low-angle LCD scene (locked ingredient, v14).*
+
 ## Locked ingredient library (Fluffy lane, 2026-11-22/23)
 
 - S-01 groove, 30s (v8): the duo mixing at the desk, crowd split

@@ -33,12 +33,23 @@ frames are the strongest reference he has. The scene locked
 inside the hour once we stopped arguing with the material and
 started listening to it.
 
+![The duo under the LCD billboards](../assets/trk02-film-still-03-lcd-duo.jpg)
+
+*The locked scene, as it plays in the film: the duo under the
+billboards, the screens running Yellow Rav3n's world above
+them.*
+
 And then, the marinating. The film was practically done and the
 Director let it sit anyway, adding spice at leisure: more filler,
 a cameo here and there. The cameo discipline is Gemini's, and it
 is the right one: a joke the audience catches is worth ten jokes
 the edit shoves at them. Pikachu appears three times. Three.
 Restraint is also a spice.
+
+![Fluffy at the decks, eyes closed; C4 beside him](../assets/trk02-film-still-02-decks-bliss.jpg)
+
+*What the marinating bought: the drop, played with eyes
+closed.*
 
 The Club's second film cost the same as the first: nothing at
 the margin, inside the same standing stack. We even rushed it on
