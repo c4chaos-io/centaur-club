@@ -9,6 +9,15 @@ folder; the repo logs only what actually posted.
 - [2026-12-19 — MUTATE AND START AGAIN.](2026-12-19-trk03-mutate-and-start-again-launch.md)
   — the TRK03 launch post on X: MYU's debut, the film
   live at club vurt., Seoul, quoting the TRK02 launch.
+- [2026-12-19 — The full Mutate and Start Again record, linked](2026-12-19-trk03-dn-pn-reply.md)
+  — the self-reply under the TRK03 launch post:
+  DN-003 and the Production Note, linked.
+- [2026-12-19 — MYU's backstory, in her own repo](2026-12-19-trk03-backstory-reply.md)
+  — the self-reply under the TRK03 launch post:
+  her backstory in the MYU repo, linked.
+- [2026-12-19 — Mutate and Start Again on Suno, linked](2026-12-19-trk03-suno-link-reply.md)
+  — the self-reply under the TRK03 launch post:
+  the track on Suno, linked.
 - [2026-12-12 — You had us at "AI Music Freaks"](2026-12-12-trk02-ai-music-freaks-qt.md)
   — the outreach quote post: a reply to
   @PandoraParallel, carrying the TRK02 film.

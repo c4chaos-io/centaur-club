@@ -81,6 +81,14 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 - 2026-12-19 — **Launch:** "MUTATE AND START AGAIN."
   The TRK03 film launch on X, MYU's debut:
   https://x.com/c4chaos/status/2134326793859637366
+- 2026-12-19 — **Repo links reply:** DN-003 and the
+  Production Note, linked in a self-reply under the
+  launch post.
+- 2026-12-19 — **Backstory reply:** MYU's backstory in
+  her own repo, linked in a self-reply under the
+  launch post.
+- 2026-12-19 — **Suno link reply:** the track,
+  linked in a self-reply under the launch post.
 - 2026-12-12 — **Outreach QT:** "you had us at
   'AI Music Freaks'" — the film, carried into
   @PandoraParallel's thread.
