@@ -1,5 +1,6 @@
-MUTATE AND START AGAIN.
-ᴛʜᴇ ꜱᴏɴɢ ᴄᴀᴍᴇ ꜰɪʀꜱᴛ. ᴛʜᴇɴ ᴛʜᴇ ᴀʀᴛɪꜱᴛ.
+# MUTATE AND START AGAIN.
+
+### ᴛʜᴇ ꜱᴏɴɢ ᴄᴀᴍᴇ ꜰɪʀꜱᴛ. ᴛʜᴇɴ ᴛʜᴇ ᴀʀᴛɪꜱᴛ.
 
 TRK02, "Tokyo Edge," is an instrumental. Two DJs in the middle of Shibuya Crossing, all city and pulse, no singer anywhere in it.
 
