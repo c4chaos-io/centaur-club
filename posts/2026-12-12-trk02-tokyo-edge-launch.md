@@ -38,6 +38,23 @@ exactly three times.
   playlist; the description as shipped is filed
   in the [YouTube release post](2026-12-12-trk02-youtube-release.md))
 
+## Stills from the film
+
+![The club parked in Shibuya Crossing, aerial](../assets/trk02-film-still-01-aerial.jpg)
+
+*The opening aerial: the club in the middle of
+the crossing, the duo on the billboards.*
+
+![Fluffy at the decks, eyes closed; C4 beside him](../assets/trk02-film-still-02-decks-bliss.jpg)
+
+*At the decks: Fluffy in the drop, eyes closed;
+C4 on the faders beside him.*
+
+![The duo under the LCD billboards](../assets/trk02-film-still-03-lcd-duo.jpg)
+
+*Under the billboards: the low-angle LCD scene,
+Yellow Rav3n's world on the screens above.*
+
 ## The launch post (2026-12-12, 10:16 AM PST)
 
 **The post on X:** https://x.com/c4chaos/status/2131815557452468591
