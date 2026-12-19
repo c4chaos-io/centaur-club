@@ -92,6 +92,9 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 - 2026-12-19 — **Studio entry reply:** the TRK03
   entry in the Centaur Production repo, linked in a
   self-reply under the launch post.
+- 2026-12-19 — **YouTube reply:** the extended cut
+  on YouTube, linked in a self-reply under the
+  launch post.
 - 2026-12-12 — **Outreach QT:** "you had us at
   'AI Music Freaks'" — the film, carried into
   @PandoraParallel's thread.

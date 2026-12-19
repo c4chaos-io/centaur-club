@@ -21,6 +21,9 @@ folder; the repo logs only what actually posted.
 - [2026-12-19 — The studio entry, in the Centaur Production repo](2026-12-19-trk03-cp-entry-reply.md)
   — the self-reply under the TRK03 launch post:
   the studio-level entry in the CP repo, linked.
+- [2026-12-19 — On YouTube: the extended cut](2026-12-19-trk03-youtube-reply.md)
+  — the self-reply under the TRK03 launch post:
+  the YouTube version, linked.
 - [2026-12-12 — You had us at "AI Music Freaks"](2026-12-12-trk02-ai-music-freaks-qt.md)
   — the outreach quote post: a reply to
   @PandoraParallel, carrying the TRK02 film.
