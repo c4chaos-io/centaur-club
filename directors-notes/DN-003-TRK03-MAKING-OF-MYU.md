@@ -5,6 +5,8 @@
 
 ---
 
+![MYU, the killer smile, live at club vurt.](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-01-killer-smile.jpg)
+
 The song came first. That is the whole note, almost.
 
 TRK02, "Tokyo Edge," had no singer. We pushed its DNA
@@ -76,6 +78,8 @@ The staging in the film is the staging in the story. She
 performs in front, where a singer belongs. The Duo stay
 behind the desk, where they belong. Nobody crosses that
 line in either direction, in the fiction or on the set.
+
+![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-02-full-stage.jpg)
 
 And the form itself was a refusal. The grain of AI music
 video right now runs toward slopcore: a long social and

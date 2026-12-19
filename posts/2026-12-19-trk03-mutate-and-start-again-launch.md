@@ -46,15 +46,15 @@ cc @screenweaver_ai @mvoltron @Skoorbkaz
 
 ## // STILLS FROM THE FILM
 
-![MYU, the killer smile, mic in hand, the Duo behind her](../assets/trk03-still-01-killer-smile.jpg)
+![MYU, the killer smile, mic in hand, the Duo behind her](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-01-killer-smile.jpg)
 
 *The killer smile. Her in front, the Duo where they belong.*
 
-![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](../assets/trk03-still-02-full-stage.jpg)
+![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-02-full-stage.jpg)
 
 *The full stage. One room, three characters, nobody crosses the line.*
 
-![MYU close up, singing](../assets/trk03-still-03-closeup.jpg)
+![MYU close up, singing](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-03-closeup.jpg)
 
 *Close up. The streak, the star clip, the marks, all hers.*
 

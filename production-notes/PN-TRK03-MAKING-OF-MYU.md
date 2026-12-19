@@ -144,6 +144,11 @@ snapshot worth keeping: the plan and the cut are the
 same document, checked against each other frame by
 frame.
 
+The staging, as it landed (frame pulled from the
+finished film, filed in MYU's repo):
+
+![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-02-full-stage.jpg)
+
 ## // 4. THE BOOKENDS (HOUSE LANE)
 
 The walk-in intro and the outro were built in the house
@@ -219,6 +224,12 @@ with the period (Director's ruling, 2026-12-17).
 - Intro of record: video/vurt-walkin-intro-v8-20s.mp4.
   Outro of record: video/vurt-outtro-v3-16s.mp4.
 - Locked live still: stills/myu-duo-live-vurt-LOCKED-v3.jpg.
+- Stills from the finished film (pulled 2026-12-19,
+  filed in MYU's repo, assets/):
+  trk03-still-01-killer-smile.jpg,
+  trk03-still-02-full-stage.jpg,
+  trk03-still-03-closeup.jpg. Woven into the launch
+  post, DN-003, and this note.
 - Cover of record: cover-trk03-featuring-myu-v26.png.
 - Backstory of record: BACKSTORY-TRK03-MYU-v1.md
   (Part 2 locked 2026-11-23; streak origin overridden
