@@ -306,8 +306,18 @@ with it.
   cc line, club vurt. billing).
   Baseline: 30 views / 1 bookmark at 8:42 AM PT.
   Auto-logged in the spicy-boom INDEX; day-7 judging
-  Sat 2026-12-26. Remaining at filing: YouTube upload,
-  CP repo push, self-reply, MYU repo Phase 2.
+  Sat 2026-12-26. Same day: four self-replies posted
+  (DN/PN, backstory, Suno, CP studio entry), the CP
+  catalog entry pushed, MYU repo Phase 2 launch part
+  live (diary + Latest), stills woven into the repos.
+- YOUTUBE (2026-12-19): the alternate cut, the one
+  that opens at club vurt., uploaded by the Director
+  to MYU's YouTube playlist:
+  https://www.youtube.com/watch?v=fMXu2U95ofM
+  Title and short description of record:
+  youtube-trk03-title-description-v4.txt.
+  Remaining: nothing on the launch checklist except
+  the parked repo announcement tweet, Director's call.
 
 ---
 ~C4Chaos / Fluffy (A Centaur Production)

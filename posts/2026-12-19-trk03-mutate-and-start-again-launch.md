@@ -66,4 +66,4 @@ cc @screenweaver_ai @mvoltron @Skoorbkaz
 - Director's Note (the making of MYU): [DN-003](../directors-notes/DN-003-TRK03-MAKING-OF-MYU.md)
 - Production Note (the receipts): [PN-TRK03](../production-notes/PN-TRK03-MAKING-OF-MYU.md)
 - X launch post: https://x.com/c4chaos/status/2134326793859637366
-- YouTube: [TO BE ADDED AT LAUNCH: the video URL]
+- YouTube (the other cut, opening at club vurt.): https://www.youtube.com/watch?v=fMXu2U95ofM
