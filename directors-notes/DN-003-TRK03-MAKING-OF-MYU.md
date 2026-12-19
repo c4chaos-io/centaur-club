@@ -1,6 +1,6 @@
 # // DIRECTOR'S NOTE: THE MAKING OF MYU
 ## TRK03 · MUTATE AND START AGAIN · Centaur Club at the Edge of Eternity
-## Filed 2026-12-17, ahead of the launch. The Production Note carries
+## Filed 2026-12-17, ahead of the launch; rev 2026-12-19. The Production Note carries
 ## the receipts; this note carries the reasons.
 
 ---
@@ -76,6 +76,24 @@ The staging in the film is the staging in the story. She
 performs in front, where a singer belongs. The Duo stay
 behind the desk, where they belong. Nobody crosses that
 line in either direction, in the fiction or on the set.
+
+And the form itself was a refusal. The grain of AI music
+video right now runs toward slopcore: a long social and
+technological commentary wearing a song as a costume,
+faces optional, performance beside the point. Making
+one of those is one thing. We went the other way, old
+school: a live performance, in an underground club, in
+Seoul. Three characters on one stage, in one room, in
+front of a crowd, and every one of them has to stay
+themselves for three minutes while the camera moves and
+the song does not stop. A singer who is recognizably
+the same girl in every shot. Two DJs who stay behind
+the desk and stay who they are. Consistency is the
+whole craft, and it does not come free with the tools.
+It comes from locked stills, argued frames, and a
+director willing to throw a take away. On a shoestring,
+on an iPhone, that is the hard version of this art
+form. We do not do easy.
 
 And the ending is the Director's own hands. The
 generated outro kept inventing a city that was not
