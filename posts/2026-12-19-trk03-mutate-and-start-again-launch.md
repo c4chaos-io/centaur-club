@@ -44,13 +44,19 @@ Enjoy the show.
 cc @screenweaver_ai @mvoltron @Skoorbkaz
 ---
 
-## // VIDEO STILL
+## // STILLS FROM THE FILM
 
-[SCREENSHOT TO BE ADDED AT LAUNCH: a frame from the TRK03 film.
-Standing candidate: the locked live still,
-stills/myu-duo-live-vurt-LOCKED-v3.jpg (MYU in front, the Duo
-behind the desk, vurt. crowd). Director may swap in any frame
-pulled from the clean master.]
+![MYU, the killer smile, mic in hand, the Duo behind her](../assets/trk03-still-01-killer-smile.jpg)
+
+*The killer smile. Her in front, the Duo where they belong.*
+
+![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](../assets/trk03-still-02-full-stage.jpg)
+
+*The full stage. One room, three characters, nobody crosses the line.*
+
+![MYU close up, singing](../assets/trk03-still-03-closeup.jpg)
+
+*Close up. The streak, the star clip, the marks, all hers.*
 
 ## // LINKS
 
