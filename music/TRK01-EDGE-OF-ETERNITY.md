@@ -31,6 +31,22 @@ Launch companion art: `assets/centaur-club-tweet-art-v2.jpg`
 gave away the ending — see the repo note in `posts/POSTS-TRK01.md`)
 ![Launch companion art v2](../assets/centaur-club-tweet-art-v2.jpg)
 
+## Stills from the film
+
+Screen grabs by the Director from the shipped film
+(added 2026-12-19). Interior frames only; the ending
+stays sealed.
+
+![Fluffy scratching at the deck, in profile](../assets/trk01-film-still-01-scratch.jpg)
+
+![The duo at the decks, the mandala behind them](../assets/trk01-film-still-02-duo-booth.jpg)
+
+![Close-up: Fluffy, eyes closed; C4 beside him](../assets/trk01-film-still-03-bliss-closeup.jpg)
+
+![C4 conducting, arms wide over the crowd](../assets/trk01-film-still-04-conductor.jpg)
+
+![The crowd, hands up, the duo on stage](../assets/trk01-film-still-05-crowd.jpg)
+
 ## Credits
 
 - Inspired by handhat (Tibet), via @snowlion1949's post of
