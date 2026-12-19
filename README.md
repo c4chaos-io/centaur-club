@@ -78,49 +78,8 @@ and [DN-001](directors-notes/DN-001-TRK01-EDGE-OF-ETERNITY.md).
 
 ## Posts
 
-- 2026-12-19 — **Launch:** "MUTATE AND START AGAIN."
-  The TRK03 film launch on X, MYU's debut:
-  https://x.com/c4chaos/status/2134326793859637366
-- 2026-12-19 — **Repo links reply:** DN-003 and the
-  Production Note, linked in a self-reply under the
-  launch post.
-- 2026-12-19 — **Backstory reply:** MYU's backstory in
-  her own repo, linked in a self-reply under the
-  launch post.
-- 2026-12-19 — **Suno link reply:** the track,
-  linked in a self-reply under the launch post.
-- 2026-12-19 — **Studio entry reply:** the TRK03
-  entry in the Centaur Production repo, linked in a
-  self-reply under the launch post.
-- 2026-12-19 — **YouTube reply:** the extended cut
-  on YouTube, linked in a self-reply under the
-  launch post.
-- 2026-12-12 — **Outreach QT:** "you had us at
-  'AI Music Freaks'" — the film, carried into
-  @PandoraParallel's thread.
-- 2026-12-12 — **Suno link reply:** the track,
-  linked in a self-reply under the launch post.
-- 2026-12-12 — **YouTube release:** the TRK02 film
-  joins the Centaur Club playlist on YouTube.
-- 2026-12-12 — **Repo links reply:** the full
-  record, linked in a self-reply under the
-  launch post.
-- 2026-12-12 — **Launch:** "CENTAUR CLUB: TOKYO EDGE."
-  The TRK02 film launch on X:
-  https://x.com/c4chaos/status/2131815557452468591
-- 2026-11-30 — **YouTube release:** the TRK01 film on
-  the Director's YouTube channel.
-- 2026-11-21 — **Booster:** "THE SINGULARITY IS HERE."
-  A one-line quote post of the launch.
-- 2026-11-18 — **Repo launch:** "THE CENTAUR CLUB IS
-  NOW OFFICIALLY OPEN." This repo goes live.
-- 2026-11-17 — **Follow-up:** "FLUFFY IN THE MIX: THE OUTTAKES."
-  The outtake that outgrew its slot, plus the receipts.
-- 2026-11-16 — **Launch:** "CENTAUR CLUB: EDGE OF ETERNITY."
-  The film launch on X:
-  https://x.com/c4chaos/status/2122352026877300958
-
-Full texts in the [Posts index](posts/README.md).
+All of them, one dated file per post, newest first:
+[Posts index](posts/README.md)
 
 ## Paper trail
 
