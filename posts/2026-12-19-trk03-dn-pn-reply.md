@@ -17,10 +17,8 @@ The date ledger, the Suno credit discipline, the slateboard, and the $29.99 it c
 https://github.com/c4chaos-io/centaur-club/blob/main/production-notes/PN-TRK03-MAKING-OF-MYU.md
 ```
 
-*Repo note: verified by two converged reads after posting
-(author @c4chaos, 8:55 AM Dec 19, threaded under the launch
-post, both GitHub links resolving). Baseline at
-verification: 8 views.*
+*Filed as shipped: @c4chaos, 8:55 AM Dec 19, threaded under the launch
+post, both GitHub links resolving. Baseline: 8 views.*
 
 — ~C4Chaos / Fluffy (A Centaur Production)
 

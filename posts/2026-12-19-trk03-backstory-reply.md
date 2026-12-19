@@ -11,10 +11,8 @@ And MYU herself lives in her own repo. Her backstory, in her own register: the p
 https://github.com/c4chaos-io/myu/blob/main/README.md
 ```
 
-*Repo note: verified by two converged reads after posting
-(author @c4chaos, 8:55 AM Dec 19, threaded under the launch
-post, link card resolving to myu/README.md). Baseline at
-verification: 6 views.*
+*Filed as shipped: @c4chaos, 8:55 AM Dec 19, threaded under the launch
+post, link card resolving to myu/README.md. Baseline: 6 views.*
 
 — ~C4Chaos / Fluffy (A Centaur Production)
 

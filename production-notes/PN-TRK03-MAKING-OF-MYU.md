@@ -292,9 +292,8 @@ with it.
   Shipped text of record:
   tweet-launch-trk03-SHIPPED.txt (Director edits at
   posting: promise line wording, expanded hashtags,
-  cc line, club vurt. billing). Verified by two
-  converged reads after a first read caught a mid-edit
-  state. Baseline: 30 views / 1 bookmark at 8:42 AM PT.
+  cc line, club vurt. billing).
+  Baseline: 30 views / 1 bookmark at 8:42 AM PT.
   Auto-logged in the spicy-boom INDEX; day-7 judging
   Sat 2026-12-26. Remaining at filing: YouTube upload,
   CP repo push, self-reply, MYU repo Phase 2.

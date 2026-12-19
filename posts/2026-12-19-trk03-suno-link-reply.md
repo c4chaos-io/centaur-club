@@ -11,10 +11,8 @@ The track itself, on Suno. TRK03: MUTATE AND START AGAIN, featuring MYU, finishe
 https://suno.com/s/PyMaiDIgAroKlOBF
 ```
 
-*Repo note: verified by two converged reads after posting
-(author @c4chaos, 8:56 AM Dec 19, threaded under the launch
-post, link card resolving to the track on Suno). Baseline
-at verification: 6 views.*
+*Filed as shipped: @c4chaos, 8:56 AM Dec 19, threaded under the launch
+post, link card resolving to the track on Suno. Baseline: 6 views.*
 
 — ~C4Chaos / Fluffy (A Centaur Production)
 
