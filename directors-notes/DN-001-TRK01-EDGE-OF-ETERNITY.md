@@ -29,6 +29,11 @@ not from vibes, and the Director's eye, not the audit, was the
 verdict of record. The method does not relax because the room is
 fun. The method is why the room works.
 
+![The duo at the decks, the mandala behind them](../assets/trk01-film-still-02-duo-booth.jpg)
+
+*The room as built: the duo at the decks, the sign at
+their backs, the mandala turning.*
+
 TRK01 taught the lesson this repository exists to share. The film
 is 3 minutes 12 seconds, shipped at 1080p, and its marginal cost
 was **ZERO DOLLARS**. Not cheap: zero. The whole generation campaign
@@ -46,6 +51,11 @@ the marathon inside the meter window. Lock the still before you
 spend the clip. Fix small things in the edit, never by re-rolling
 a performance that already passed. The human stays the bottleneck
 by design, because taste is the bottleneck worth having.
+
+![C4 conducting, arms wide over the crowd](../assets/trk01-film-still-04-conductor.jpg)
+
+*The bottleneck at work: the Director conducting his
+own film, arms wide over the crowd.*
 
 We are not selling anything here. We are artisans sharing a
 process, in the open, with the receipts attached, so anyone who
