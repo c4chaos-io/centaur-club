@@ -6,6 +6,12 @@ the way the records keep them.
 
 ## TRK03 — Mutate and Start Again (club vurt., Seoul)
 
+![The facade of club vurt. at night, the Centaur Club poster on the front](assets/vurt-facade-intro-frame-v1.jpg)
+
+*The front door: a shared glass doorway under the
+karaoke sign, a chalk board that says vurt / B1,
+and, for one night, our poster on the facade.*
+
 ![MYU, the killer smile, mic in hand](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-01-killer-smile.jpg)
 
 *The killer smile. Mid-song, all hers.*
