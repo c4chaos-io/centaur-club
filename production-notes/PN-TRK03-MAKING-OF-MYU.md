@@ -249,8 +249,8 @@ locked, bookends at their versions of record, cover
 v26 final. The film has been finished for weeks at the
 time of this filing. It is marinating, by house habit
 and the Director's sequencing, while other backlogs
-clear (the TRK02 view gate in §8 is the launch chain's
-own lock, not a delay).
+clear (the wait was the launch chain's own
+sequencing, not a delay).
 
 Tool stack of record, stated plainly because the pride
 is earned: the performance segments were generated on
@@ -266,59 +266,3 @@ Muse Video 2 enters the house stack for FUTURE projects
 from that date; per house doctrine it does not reopen a
 wrapped film, and no TRK03 frame is being regenerated
 with it.
-
-## // 8. LAUNCH PACKAGE AND OPEN GATES
-
-- Launch text of record: tweet-launch-trk03-v9.txt,
-  locked by the Director 2026-12-17 for BOTH the X
-  launch tweet and the CP repo launch post. The repo
-  post is staged as POST-CP-REPO-TRK03-LAUNCH-v6.md:
-  the v9 text verbatim (2,847 characters, 522 words,
-  zero em dashes) plus a // VIDEO STILL placeholder
-  (standing candidate: the locked live still) and a
-  // LINKS section carrying the
-  Suno track URL, repo-relative links to this note and
-  the Director's Note, and marked placeholders for the
-  X post and YouTube URLs, which do not exist until
-  the launch happens.
-- Origin story: LAUNCH-ORIGIN-STORY-v1.md, Perspective
-  One (Centaur Production) drafted. Placement ruling
-  (2026-12-17): full detail in the CP repo; MYU's repo
-  stays light and in her voice.
-- Gates closed 2026-12-18: the CapCut post pass is
-  DONE, final export on the Director's iPhone (that
-  export is the upload file). The Suno cover swap is
-  OFF: the Director ruled to keep the track's original
-  Suno cover for the album; cover v26 stands as the
-  launch/repo cover art of record only.
-- LAUNCH ORDER (Director, 2026-12-18): the launch is
-  set for tomorrow, 2026-12-19, with TRK02 still under
-  1,000 views. The view gate is WAIVED by the Director
-  for this launch; the record keeps the count (886 at
-  last check) so the waiver is on the books, not
-  memory-holed. Execution checklist:
-  LAUNCH-DAY-CHECKLIST-TRK03.md, same folder.
-- LAUNCHED (2026-12-19): the X post shipped at 8:35 AM
-  PT, https://x.com/c4chaos/status/2134326793859637366,
-  quoting the Dec 12 TRK02 post, film attached (2:51).
-  Shipped text of record:
-  tweet-launch-trk03-SHIPPED.txt (Director edits at
-  posting: promise line wording, expanded hashtags,
-  cc line, club vurt. billing).
-  Baseline: 30 views / 1 bookmark at 8:42 AM PT.
-  Auto-logged in the spicy-boom INDEX; day-7 judging
-  Sat 2026-12-26. Same day: four self-replies posted
-  (DN/PN, backstory, Suno, CP studio entry), the CP
-  catalog entry pushed, MYU repo Phase 2 launch part
-  live (diary + Latest), stills woven into the repos.
-- YOUTUBE (2026-12-19): the alternate cut, the one
-  that opens at club vurt., uploaded by the Director
-  to MYU's YouTube playlist:
-  https://www.youtube.com/watch?v=fMXu2U95ofM
-  Title and short description of record:
-  youtube-trk03-title-description-v4.txt.
-  Remaining: nothing on the launch checklist except
-  the parked repo announcement tweet, Director's call.
-
----
-~C4Chaos / Fluffy (A Centaur Production)
