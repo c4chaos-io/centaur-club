@@ -25,6 +25,15 @@ Them behind the desk, where they belong.*
 
 *Close up. The streak, the star clip, the marks.*
 
+## MYU UGC — Still Can't Sleep (the morning after)
+
+[![MYU, finger heart, from the morning-after video](assets/myu-ugc-finger-heart-v1.jpg)](posts/2026-12-20-myu-ugc-still-cant-sleep.md)
+
+*The finger heart, from the morning-after video she
+filmed herself the day after the debut: no stage, no
+lights, a sore voice. Jeongmal gomawoyo.
+[The post entry.](posts/2026-12-20-myu-ugc-still-cant-sleep.md)*
+
 ## TRK02 — Tokyo Edge (Shibuya Crossing, Tokyo)
 
 ![The club parked in the middle of Shibuya Crossing](assets/trk02-film-still-01-aerial.jpg)
