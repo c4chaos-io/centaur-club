@@ -182,6 +182,11 @@ record: vurt-entrance-night-16x9-v3-poster-noborder.jpg).
   the performance: MYU performs in front of the mixing
   table, crowd side, and never touches the decks; the
   Duo stay behind the desk.
+- THE EXTENDED CUT. The extended cut of the film starts
+  and ends at the front of the real club vurt.: the
+  bookends above are its opening and closing frames.
+  It is the cut published on YouTube:
+  https://www.youtube.com/watch?v=fMXu2U95ofM
 
 ## // 5. FILED FAILURES (COMEDY GOLD, WITH LESSONS)
 
