@@ -158,4 +158,4 @@ is published here.
 
 ---
 
-← [Production Notes index](README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md)
+← [Production Notes index](README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md) · [The TRK01 launch post](../posts/2026-11-16-trk01-launch.md)

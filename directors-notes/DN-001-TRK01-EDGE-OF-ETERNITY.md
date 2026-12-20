@@ -74,4 +74,4 @@ Watch to the end.
 
 ---
 
-← [Director's Notes index](README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md)
+← [Director's Notes index](README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md) · [The TRK01 launch post](../posts/2026-11-16-trk01-launch.md)

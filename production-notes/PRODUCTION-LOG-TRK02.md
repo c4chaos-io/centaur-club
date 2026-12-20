@@ -173,4 +173,4 @@ The TRK01 method held and gained four entries:
 
 ---
 
-← [Production Notes index](README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md)
+← [Production Notes index](README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md) · [The TRK02 launch post](../posts/2026-12-12-trk02-tokyo-edge-launch.md)

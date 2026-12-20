@@ -67,4 +67,4 @@ run it.
 
 ---
 
-← [Director's Notes index](README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md)
+← [Director's Notes index](README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md) · [Repo home](../README.md) · [The TRK02 launch post](../posts/2026-12-12-trk02-tokyo-edge-launch.md)
