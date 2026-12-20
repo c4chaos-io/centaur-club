@@ -57,6 +57,18 @@ behind them.*
 
 *The crowd, from the booth's side of the glass.*
 
+## The covers
+
+![The Centaur Club album cover: the duo at the decks](assets/centaur-club-album-cover-v10.jpg)
+
+*The album cover. The duo at the decks, the room
+theirs.*
+
+![The TRK03 cover, featuring MYU](assets/cover-trk03-featuring-myu-v26.jpg)
+
+*The TRK03 cover of record, featuring MYU. The song
+came first; then she stepped into the frame.*
+
 ---
 
 *More frames as the tracks accumulate. The club is
