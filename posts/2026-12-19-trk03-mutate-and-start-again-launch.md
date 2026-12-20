@@ -48,6 +48,14 @@ cc @screenweaver_ai @mvoltron @Skoorbkaz
 
 ## // STILLS FROM THE FILM
 
+![The facade of club vurt. at night, the Centaur Club poster on the front](../assets/vurt-facade-intro-frame-v1.jpg)
+
+*The front door of club vurt., Hapjeong, Seoul: a
+shared glass doorway under the karaoke sign and a
+chalk board that says vurt / B1. The extended cut
+opens and closes on this street: [watch it on
+YouTube](https://www.youtube.com/watch?v=fMXu2U95ofM).*
+
 ![MYU, the killer smile, mic in hand, the Duo behind her](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-01-killer-smile.jpg)
 
 *The killer smile. Her in front, the Duo where they belong.*
