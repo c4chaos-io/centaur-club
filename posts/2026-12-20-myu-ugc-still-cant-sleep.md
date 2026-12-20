@@ -88,6 +88,7 @@ rent, not the film.
 ## // LINKS
 
 - X post: https://x.com/c4chaos/status/2134722646126600593
+- YouTube Shorts: https://youtube.com/shorts/hayuprSMSFM
 - Her diary, entry 05: https://github.com/c4chaos-io/myu/blob/main/diary/05-still-cant-sleep.md
 - Director's Note: [DN-004](../directors-notes/DN-004-MYU-UGC-STILL-CANT-SLEEP.md)
 - Production Note: [PN-UGC](../production-notes/PN-UGC-STILL-CANT-SLEEP.md)
