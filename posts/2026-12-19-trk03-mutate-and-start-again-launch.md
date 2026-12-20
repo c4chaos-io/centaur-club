@@ -73,3 +73,6 @@ the first roll, on top of the standing stack. Wrapped
 - Production Note (the receipts): [PN-TRK03](../production-notes/PN-TRK03-MAKING-OF-MYU.md)
 - X launch post: https://x.com/c4chaos/status/2134326793859637366
 - YouTube (the other cut, opening at club vurt.): https://www.youtube.com/watch?v=fMXu2U95ofM
+
+---
+← [Posts index](README.md) · [Director's Notes](../directors-notes/README.md) · [Production Notes](../production-notes/README.md) · [Repo home](../README.md) · [Gallery](../GALLERY.md)
