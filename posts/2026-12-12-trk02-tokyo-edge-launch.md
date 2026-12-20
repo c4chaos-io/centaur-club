@@ -101,6 +101,11 @@ confirmed). Baseline at verification: 14 views,
 - **Films:** [Storyboard TRK02](../films/STORYBOARD-TRK02.md)
 - **All posts for this track:** [TRK02 posts](POSTS-TRK02.md)
 
+**Cost of TRK02: ZERO DOLLARS.** Rushed on purpose inside the
+meter before the Muse weekly usage reset; the final cut went
+to Gemini, the stack's underused seat. Same standing stack,
+$102.92/month all in, nothing spent beyond it.
+
 — ~C4Chaos / Fluffy (A Centaur Production)
 
 ---

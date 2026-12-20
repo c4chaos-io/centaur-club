@@ -60,6 +60,12 @@ cc @screenweaver_ai @mvoltron @Skoorbkaz
 
 *Close up. The streak, the star clip, the marks, all hers.*
 
+**Cost of TRK03: $29.99.** The one paid production in
+the Club so far: a $19.99 Suno credit pack and a $10
+Muse token bank, inside the $30 ceiling set before
+the first roll, on top of the standing stack. Wrapped
+2026-11-29, weeks before Muse Video 2 existed.
+
 ## // LINKS
 
 - Suno track: https://suno.com/s/PyMaiDIgAroKlOBF
