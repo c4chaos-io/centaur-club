@@ -22,6 +22,17 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ![Album cover v10 — the duo at the decks](assets/centaur-club-album-cover-v10.jpg)
 
+## Gallery
+
+[GALLERY.md](GALLERY.md) — frames from the films
+themselves: all three tracks, pulled from the
+finished cuts.
+
+![The club parked in the middle of Shibuya Crossing](assets/trk02-film-still-01-aerial.jpg)
+
+*TRK02's opening aerial: the club, in the middle of
+the busiest scramble on Earth.*
+
 ## Posts
 
 All of them, one dated file per post, newest first:
