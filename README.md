@@ -24,7 +24,7 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ## Gallery
 
-[GALLERY.md](GALLERY.md) — frames from the films
+[Gallery](GALLERY.md) — frames from the films
 themselves: all three tracks, pulled from the
 finished cuts.
 

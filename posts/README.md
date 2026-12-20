@@ -66,4 +66,4 @@ folder; the repo logs only what actually posted.
 
 ---
 
-← [Repo home](../README.md) · [Director's Notes](../directors-notes/README.md) · [Production Notes](../production-notes/README.md)
+← [Repo home](../README.md) · [Director's Notes](../directors-notes/README.md) · [Production Notes](../production-notes/README.md) · [Gallery](../GALLERY.md)

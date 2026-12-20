@@ -21,4 +21,4 @@ cost, and what it taught. Numbered DN-001, DN-002,
 
 ---
 
-← [Repo home](../README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md)
+← [Repo home](../README.md) · [Production Notes](../production-notes/README.md) · [Posts](../posts/README.md) · [Gallery](../GALLERY.md)

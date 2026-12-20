@@ -24,4 +24,4 @@ and method. One log per track, listed newest first.
 
 ---
 
-← [Repo home](../README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md)
+← [Repo home](../README.md) · [Director's Notes](../directors-notes/README.md) · [Posts](../posts/README.md) · [Gallery](../GALLERY.md)
