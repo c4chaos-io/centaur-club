@@ -209,13 +209,32 @@ record: vurt-entrance-night-16x9-v3-poster-noborder.jpg).
 
 ## // 6. THE VENUE FACTS
 
-Every factual claim about the real club in the launch
-copy was fact-checked before use: FC ledger
-~/workspace/factcheck/fc-2026-11-29-gemini-club-vurt-brief.md,
-verdict CLEAN, and the cleared launch fact block sits in
-the MYU repo draft's Production Notes, Note 11. The
-club's own styling is used throughout: vurt., lowercase,
-with the period (Director's ruling, 2026-12-17).
+Why club vurt.? The Director asked where in South Korea
+is the best place to debut MYU's performance, and Fluffy
+returned with club vurt. because it matches the vibe and
+the backstory of MYU: a den for underground artists and
+artisans, small, serious, and hers to win. Another
+serendipitous moment; the venue chose the story as much
+as the story chose the venue.
+
+The significant facts about the real club, each one
+verified before it was used anywhere in the launch copy:
+
+- club vurt., B1, 11 Dongmak-ro, Mapo-gu,
+  Hapjeong-dong, Seoul. The club's own styling is used
+  throughout: vurt., lowercase, with the period
+  (Director's ruling, 2026-12-17).
+- Opened in 2014 by Djilogue (Hwang Yoo-jun), with a
+  co-founder who is now his wife.
+- Slogan: "Ancient Future."
+- The Korea JoongAng Daily calls it Seoul's first
+  techno club, and its oldest.
+- A concrete basement of about 200 capacity, under a
+  karaoke floor. The only marker is a small chalk board
+  reading "vurt / B1", inside a shared glass doorway
+  under the Q karaoke sign.
+- A strict no-photos rule on the floor.
+- SUNA is a resident DJ and operator of the club.
 
 ## // 7. FILES OF RECORD
 
