@@ -65,6 +65,11 @@ https://x.com/c4chaos/status/2134326793859637366)
 Baseline at posting (2026-12-20, 10:49 AM PT):
 10 views, 0 replies, 0 reposts, 0 likes, 1 bookmark.
 
+Also shipped the same day: the YouTube Short (below)
+and a Reel on the Director's Instagram account,
+@c4chaos, with the extended-cut link riding in a
+pinned comment.
+
 Self-reply under the post, the same morning: her
 diary entry, linked.
 https://github.com/c4chaos-io/myu/blob/main/diary/05-still-cant-sleep.md
