@@ -3,6 +3,8 @@
 
 ---
 
+![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-02-full-stage.jpg)
+
 ## // 0. DATE LEDGER (THE PRIOR-ART RECORD)
 
 - 2026-11-21: MUTATE AND START AGAIN finished on Suno
@@ -141,11 +143,6 @@ first roll, and the map above is the film. That is the
 snapshot worth keeping: the plan and the cut are the
 same document, checked against each other frame by
 frame.
-
-The staging, as it landed (frame pulled from the
-finished film, filed in MYU's repo):
-
-![The full stage: Fluffy at the decks, MYU center, C4 at the right deck](https://raw.githubusercontent.com/c4chaos-io/myu/main/assets/trk03-still-02-full-stage.jpg)
 
 ## // 4. THE BOOKENDS (HOUSE LANE)
 
