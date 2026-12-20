@@ -1,7 +1,5 @@
 # // PRODUCTION NOTE: THE MAKING OF MYU AND HER BACKSTORY
-### TRK03 · MUTATE AND START AGAIN · Centaur Club at the Edge of Eternity
-### Filed 2026-12-17, ahead of the launch. The Director's Note carries
-### the reasons; this note carries the receipts.
+*TRK03 · MUTATE AND START AGAIN · Centaur Club at the Edge of Eternity. Filed 2026-12-17, ahead of the launch. The Director's Note carries the reasons; this note carries the receipts.*
 
 ---
 
