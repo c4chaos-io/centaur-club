@@ -6,6 +6,10 @@ cost, and what it taught. Numbered DN-001, DN-002,
 
 ## Index
 
+- [DN-004 — MYU UGC: The Morning After](DN-004-MYU-UGC-STILL-CANT-SLEEP.md)
+  (2026-12-20) — the performance is the film, this is
+  the person: the accident that stayed, the flaw that
+  stayed, and a name spelled the way she says it.
 - [DN-003 — TRK03: The Making of MYU](DN-003-TRK03-MAKING-OF-MYU.md)
   (2026-12-19) — the song came first, then the artist:
   why a voice that belonged to nobody got a whole life

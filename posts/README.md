@@ -6,6 +6,10 @@ folder; the repo logs only what actually posted.
 
 ## Entries (newest first)
 
+- [2026-12-20 — STILL CAN'T SLEEP.](2026-12-20-myu-ugc-still-cant-sleep.md)
+  — the MYU UGC post on X: the morning after her
+  debut, a quote post of the TRK03 launch, with her
+  diary entry linked in the self-reply.
 - [2026-12-19 — MUTATE AND START AGAIN.](2026-12-19-trk03-mutate-and-start-again-launch.md)
   — the TRK03 launch post on X: MYU's debut, the film
   live at club vurt., Seoul, quoting the TRK02 launch.

@@ -5,6 +5,11 @@ and method. One log per track, listed newest first.
 
 ## Index
 
+- [Production Note — MYU UGC: Still Can't Sleep](PN-UGC-STILL-CANT-SLEEP.md)
+  (2026-12-20) — the UGC record: the Muku six-part
+  structure as built, the Gemini test bed, the
+  two-part Muse Video 2 run, the kept flaw, and $0
+  incremental.
 - [Production Note — TRK03: The Making of MYU and Her Backstory](PN-TRK03-MAKING-OF-MYU.md)
   (2026-12-19) — the TRK03 record: the date ledger from
   the Nov 21 track to the Dec 19 launch, the slateboard

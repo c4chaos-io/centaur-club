@@ -13,6 +13,9 @@ trail: Director's Notes and Production Notes, [Yellow Rav3n](https://github.com/
 
 ## Latest
 
+- [MYU UGC — Still Can't Sleep](posts/2026-12-20-myu-ugc-still-cant-sleep.md)
+  — the morning after the debut: her first self-filmed
+  video, the day after club vurt.
 - [TRK03 — Mutate and Start Again](posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
   — MYU's debut, live at club vurt., Seoul.
 - [TRK02 — Tokyo Edge](posts/2026-12-12-trk02-tokyo-edge-launch.md)
