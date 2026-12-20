@@ -66,13 +66,13 @@ theirs.*
 
 ![The TRK03 cover, featuring MYU](assets/image%20cover-trk03-featuring-myu-v26.jpg)
 
+*The TRK03 cover of record, featuring MYU. The song
+came first; then she stepped into the frame.*
+
 ![The Centaur Club album cover on Suno](assets/centaur-club-album-cover-suno-v1.jpg)
 
 *The album cover as it sits on Suno, where the
 tracks live.*
-
-*The TRK03 cover of record, featuring MYU. The song
-came first; then she stepped into the frame.*
 
 ---
 
