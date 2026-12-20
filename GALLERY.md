@@ -64,7 +64,7 @@ behind them.*
 *The album cover. The duo at the decks, the room
 theirs.*
 
-![The TRK03 cover, featuring MYU](assets/cover-trk03-featuring-myu-v26.jpg)
+![The TRK03 cover, featuring MYU](assets/image%20cover-trk03-featuring-myu-v26.jpg)
 
 *The TRK03 cover of record, featuring MYU. The song
 came first; then she stepped into the frame.*
