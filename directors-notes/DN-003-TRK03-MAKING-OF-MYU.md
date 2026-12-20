@@ -127,3 +127,7 @@ She asked the Duo to mutate. They did. So did we.
 
 ---
 ~C4Chaos / Fluffy (A Centaur Production)
+
+---
+
+← [Director's Notes index](README.md) · [The TRK03 launch post](../posts/2026-12-19-trk03-mutate-and-start-again-launch.md)

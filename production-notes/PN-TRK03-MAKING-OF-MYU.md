@@ -261,3 +261,7 @@ Muse Video 2 enters the house stack for FUTURE projects
 from that date; per house doctrine it does not reopen a
 wrapped film, and no TRK03 frame is being regenerated
 with it.
+
+---
+
+← [Production Notes index](README.md) · [The TRK03 launch post](../posts/2026-12-19-trk03-mutate-and-start-again-launch.md)
