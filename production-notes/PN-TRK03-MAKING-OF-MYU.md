@@ -28,7 +28,7 @@
   v26 final; Gemini Club Vurt brief fact-checked CLEAN;
   MYU repo Phase 1 (solo bio) deployed live, 22:07 PT.
 - 2026-12-16: Muse Video 2 announced. Every TRK03
-  generation predates it (see §8).
+  generation predates it (see §7).
 - 2026-12-17: launch package locked: tweet v9 as the
   text of record for X and the CP repo; placement
   ruling; vurt. styling ruling; this note and the
@@ -236,30 +236,7 @@ verified before it was used anywhere in the launch copy:
 - A strict no-photos rule on the floor.
 - SUNA is a resident DJ and operator of the club.
 
-## // 7. FILES OF RECORD
-
-- Track: MUTATE_AND_START_AGAIN_v1.mp3; lyrics
-  LYRICS-TRK03-MUTATE-v1.md (46 lines, verbatim).
-- Film: video/trk03-fullcut-v2-DIRECTOR-CLEAN.mp4
-  (171.83s, no burned-in captions). Captioned cut v1 is
-  reference only; its auto-captions garble lines.
-- Slate: SUNO-SLATE-TRK03-v2-ASBUILT.md (every segment's
-  frames pulled from the finished film itself).
-- Intro of record: video/vurt-walkin-intro-v8-20s.mp4.
-  Outro of record: video/vurt-outtro-v3-16s.mp4.
-- Locked live still: stills/myu-duo-live-vurt-LOCKED-v3.jpg.
-- Stills from the finished film (pulled 2026-12-19,
-  filed in MYU's repo, assets/):
-  trk03-still-01-killer-smile.jpg,
-  trk03-still-02-full-stage.jpg,
-  trk03-still-03-closeup.jpg. Woven into the launch
-  post, DN-003, and this note.
-- Cover of record: cover-trk03-featuring-myu-v26.png.
-- Backstory of record: BACKSTORY-TRK03-MYU-v1.md
-  (Part 2 locked 2026-11-23; streak origin overridden
-  2026-11-24: congenital, hers from birth).
-
-## // 8. WRAPPED WEEKS AGO, MARINATING ON PURPOSE
+## // 7. WRAPPED WEEKS AGO, MARINATING ON PURPOSE
 
 Prior-art dates, matching the Director's Note: the
 track was finished on Suno on 2026-11-21 (song page
@@ -272,7 +249,7 @@ locked, bookends at their versions of record, cover
 v26 final. The film has been finished for weeks at the
 time of this filing. It is marinating, by house habit
 and the Director's sequencing, while other backlogs
-clear (the TRK02 view gate in §9 is the launch chain's
+clear (the TRK02 view gate in §8 is the launch chain's
 own lock, not a delay).
 
 Tool stack of record, stated plainly because the pride
@@ -290,7 +267,7 @@ from that date; per house doctrine it does not reopen a
 wrapped film, and no TRK03 frame is being regenerated
 with it.
 
-## // 9. LAUNCH PACKAGE AND OPEN GATES
+## // 8. LAUNCH PACKAGE AND OPEN GATES
 
 - Launch text of record: tweet-launch-trk03-v9.txt,
   locked by the Director 2026-12-17 for BOTH the X
