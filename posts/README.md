@@ -10,6 +10,12 @@ folder; the repo logs only what actually posted.
   — the MYU UGC post on X: the morning after her
   debut, a quote post of the TRK03 launch, with her
   diary entry linked in the self-reply.
+- [2026-12-20 — The full Still Can't Sleep record, linked](2026-12-20-myu-ugc-cc-record-reply.md)
+  — the second self-reply under the MYU UGC post:
+  the Club post page, DN-004, and PN-UGC, linked.
+- [2026-12-20 — Her diary, linked: still can't sleep](2026-12-20-myu-ugc-diary-reply.md)
+  — the first self-reply under the MYU UGC post:
+  her diary entry 05, in her own repo, linked.
 - [2026-12-19 — MUTATE AND START AGAIN.](2026-12-19-trk03-mutate-and-start-again-launch.md)
   — the TRK03 launch post on X: MYU's debut, the film
   live at club vurt., Seoul, quoting the TRK02 launch.
